@@ -87,20 +87,38 @@ change_theme() {
     echo "1) powerline"
     echo "2) agnoster"
     echo "3) minimal"
+    echo "4) powerline-icon"
+    echo "5) powerline-multiline"
+    echo "6) powerline-light"
+    echo "7) powerline-plain"
+    echo "8) powerline-wizard"
+    echo "9) modern"
+    echo "10) modern-t"
+    echo "11) powerbash10k"
+    echo "12) robbyrussell"
+    echo "13) font"
+    echo "14) lambda"
+    echo "15) pure"
     echo ""
 
     read -rp "Choose theme: " THEME_OPTION
 
     case $THEME_OPTION in
-        1)
-            THEME="powerline"
-            ;;
-        2)
-            THEME="agnoster"
-            ;;
-        3)
-            THEME="minimal"
-            ;;
+        1) THEME="powerline" ;;
+        2) THEME="agnoster" ;;
+        3) THEME="minimal" ;;
+        4) THEME="powerline-icon" ;;
+        5) THEME="powerline-multiline" ;;
+        6) THEME="powerline-light" ;;
+        7) THEME="powerline-plain" ;;
+        8) THEME="powerline-wizard" ;;
+        9) THEME="modern" ;;
+        10) THEME="modern-t" ;;
+        11) THEME="powerbash10k" ;;
+        12) THEME="robbyrussell" ;;
+        13) THEME="font" ;;
+        14) THEME="lambda" ;;
+        15) THEME="pure" ;;
         *)
             echo "Invalid option"
             exit 1
