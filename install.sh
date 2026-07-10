@@ -66,7 +66,13 @@ install_omb() {
 
     echo ""
     echo "[*] Installing Oh My Bash for $TARGET_USER..."
-    bash -c "$(curl -fsSL https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/tools/install.sh)"
+    # Export HOME so the official install script clones to the correct location
+    # regardless of any inherited environment variables
+    bash -c "
+export HOME='$TARGET_HOME'
+export USER='$TARGET_USER'
+$(curl -fsSL https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/tools/install.sh)
+"
 }
 
 # ---------------------------------------------------------------
